@@ -1,0 +1,4 @@
+5a4edc7f-b4e0-4fab-8db4-b95fafa882f6,2026-04-16,INCOME,General,100000,salary,rifat
+100b65dd-89b8-4327-8872-77d96af41dd3,2026-04-16,INCOME,General,1000,,rifat
+6cfc73a8-41b6-460b-a1d5-b9dfa6947ca5,2026-04-16,INCOME,General,50,,rifat
+e4a8e1e0-c080-4131-86ef-97461274911d,2026-04-17,EXPENSE,General,200,sell,rifat
